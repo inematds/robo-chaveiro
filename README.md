@@ -34,7 +34,7 @@ rosto. Nada disso está implementado, e nenhuma API foi chamada.
 | O que é, a placa, segurança, ideias | [DEFINICAO.md](DEFINICAO.md) |
 | Fases e critério de pronto | [PLANO.md](PLANO.md) |
 | Regras do projeto | [CLAUDE.md](CLAUDE.md) |
-| Retomar o trabalho | [handoffs/latest.md](handoffs/latest.md) |
+| Retomar o trabalho | `handoffs/latest.md` (só na máquina local) |
 | Fotos do anúncio e ficha da placa | [referencias/](referencias/) |
 | Ideia para depois: corpos de boneco e bicho com o chaveiro como rosto | [ideias/corpos/PROPOSTAS.md](ideias/corpos/PROPOSTAS.md) |
 
@@ -44,7 +44,7 @@ Legenda: 🧠 sessão com o Nei · ⚙️ comando/script · 🤖 `claude -p`
 
 | # | Passo | Comando | Quem | Existe hoje? |
 |---|---|---|---|---|
-| 1 | Ler a definição e responder as perguntas abertas | [handoffs/latest.md](handoffs/latest.md) | 🧠 | sim |
+| 1 | Ler a definição e responder as perguntas abertas | `handoffs/latest.md` (só na máquina local) | 🧠 | sim |
 | 2 | Receber a placa e ligar, sem ativar o XiaoZhi | [PLANO.md](PLANO.md), F0 | 🧠 | não: placa a caminho |
 | 3 | Ver a porta da placa | `arduino-cli board list` | ⚙️ | não testado: sem placa |
 | 4 | Subir o servidor (no outro projeto) | `python3 ~/projetos/robo-cores3-lite/servidor/servidor.py` | ⚙️ | sim |

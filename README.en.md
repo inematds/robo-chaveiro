@@ -25,7 +25,7 @@ The board is the SpotPear ESP32-S3 1.54" (probably “muma,” “emo” version
 | What it is, the board, safety, ideas | [DEFINICAO.md](DEFINICAO.md) |
 | Phases and completion criteria | [PLANO.md](PLANO.md) |
 | Project rules | [CLAUDE.md](CLAUDE.md) |
-| Resume the work | [handoffs/latest.md](handoffs/latest.md) |
+| Resume the work | `handoffs/latest.md` (local machine only) |
 | Listing photos and board specs | [referencias/](referencias/) |
 | Idea for later: doll and animal bodies with the keychain as the face | [ideias/corpos/PROPOSTAS.md](ideias/corpos/PROPOSTAS.md) |
 
@@ -35,7 +35,7 @@ Legend: 🧠 session with Nei · ⚙️ command/script · 🤖 `claude -p`
 
 | # | Step | Command | Who | Exists today? |
 |---|---|---|---|---|
-| 1 | Read the definition and answer the open questions | [handoffs/latest.md](handoffs/latest.md) | 🧠 | yes |
+| 1 | Read the definition and answer the open questions | `handoffs/latest.md` (local machine only) | 🧠 | yes |
 | 2 | Receive the board and power it on without activating XiaoZhi | [PLANO.md](PLANO.md), F0 | 🧠 | no: board on the way |
 | 3 | Check the board’s port | `arduino-cli board list` | ⚙️ | not tested: no board |
 | 4 | Start the server (in the other project) | `python3 ~/projetos/robo-cores3-lite/servidor/servidor.py` | ⚙️ | yes |

@@ -26,7 +26,7 @@ La placa es la SpotPear ESP32-S3 1,54" (probablemente «muma», versión «emo»
 | Qué es, la placa, seguridad, ideas | [DEFINICAO.md](DEFINICAO.md) |
 | Fases y criterio de finalización | [PLANO.md](PLANO.md) |
 | Reglas del proyecto | [CLAUDE.md](CLAUDE.md) |
-| Retomar el trabajo | [handoffs/latest.md](handoffs/latest.md) |
+| Retomar el trabajo | `handoffs/latest.md` (solo en la máquina local) |
 | Fotos del anuncio y ficha de la placa | [referencias/](referencias/) |
 | Idea para más adelante: cuerpos de muñecos y animales con el llavero como rostro | [ideias/corpos/PROPOSTAS.md](ideias/corpos/PROPOSTAS.md) |
 
@@ -36,7 +36,7 @@ Leyenda: 🧠 sesión con Nei · ⚙️ comando/script · 🤖 `claude -p`
 
 | # | Paso | Comando | Quién | ¿Existe hoy? |
 |---|---|---|---|---|
-| 1 | Leer la definición y responder las preguntas abiertas | [handoffs/latest.md](handoffs/latest.md) | 🧠 | sí |
+| 1 | Leer la definición y responder las preguntas abiertas | `handoffs/latest.md` (solo en la máquina local) | 🧠 | sí |
 | 2 | Recibir la placa y encenderla, sin activar XiaoZhi | [PLANO.md](PLANO.md), F0 | 🧠 | no: la placa está en camino |
 | 3 | Comprobar el puerto de la placa | `arduino-cli board list` | ⚙️ | no probado: aún no hay placa |
 | 4 | Iniciar el servidor (en el otro proyecto) | `python3 ~/projetos/robo-cores3-lite/servidor/servidor.py` | ⚙️ | sí |
