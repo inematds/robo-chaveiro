@@ -30,6 +30,33 @@ La placa es la SpotPear ESP32-S3 1,54" (probablemente «muma», versión «emo»
 | Fotos del anuncio y ficha de la placa | [referencias/](referencias/) |
 | Idea para más adelante: cuerpos de muñecos y animales con el llavero como rostro | [ideias/corpos/PROPOSTAS.md](ideias/corpos/PROPOSTAS.md) |
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Tú pagas la placa (R$ 132,14 al 15/11/2026, sin saber el envío ni los impuestos) y necesitas un ordenador con tarjeta gráfica NVIDIA y la suscripción a Claude. Mediante el ordenador de casa, no se cobra por conversación. El camino por internet, todavía sobre el papel, cobraría por uso.
+
+- **🧠 IA:** Claude escribe cada respuesta del llavero, mediante tu suscripción. Cada conversación gasta un poco del límite del plan.
+- **⚙️ Programa, sin IA:** En el ordenador de casa, Whisper convierte la voz en texto y Chatterbox crea la voz. arduino-cli graba la placa. Nada de esto gasta IA de pago.
+- **🔌 Servicio externo:** OpenRouter, opcional y todavía solo en el diseño. Puede cobrar por uso. Consulta el precio en el sitio oficial.
+
+## Qué incluye el kit
+
+Este kit te ayuda a estudiar y planificar un llavero que conversa por voz con niños, con el diseño y las pruebas ya escritos, antes de armar el tuyo. Para eso, recibes lo siguiente:
+
+**El proyecto del llavero**
+
+- **[Ficha de la placa (en portugués)](DEFINICAO.md)**: reúne pantalla, sonido, botones y conexiones de la placa probable, y avisa lo que todavía falta comprobar con ella en la mano.
+- **[Diseño de los tres cerebros (en portugués)](DEFINICAO.md)**: compara la respuesta mediante el ordenador de casa, por internet o por los dos, con lo que exige cada camino.
+- **[Diseño del panel de los padres (en portugués)](DEFINICAO.md)**: describe cómo van a funcionar nombre, horarios, tiempo por día, pausa e historial en texto. Todavía no es un programa.
+- **[Reglas de batería y seguridad (en portugués)](DEFINICAO.md)**: explica el aviso de carga baja y los cuidados con el cordón, las piezas pequeñas y las conversaciones del niño.
+- **[Plan por fases (en portugués)](PLANO.md)**: divide la construcción en etapas, con las pruebas que muestran cuándo está lista cada una y una lista de riesgos.
+
+**Lo que viene incluido**
+
+- **[Ocho ideas de cuerpo (en portugués)](ideias/corpos/PROPOSTAS.md)**: propone animales y muñecos con el llavero en la cara: material, encaje, seguridad y costo estimado. Ninguno se ha construido.
+- **[Imágenes de los cuerpos](ideias/corpos)**: muestra cada idea y la familia reunida, en nueve imágenes hechas con IA. No son fotos ni moldes.
+- **[Solicitud lista para la IA (en portugués)](ideias/corpos/PEDIDO-CODEX.md)**: le pide a una IA que investigue, proponga y diseñe cuerpos nuevos, ya con las reglas de seguridad para niños.
+- **[Fotos y ficha de referencia](referencias)**: muestra el llavero del anuncio y el resumen en inglés de las piezas de la placa, para comparar antes de comprar.
+
 ## El proceso, de principio a fin
 
 Leyenda: 🧠 sesión con Nei · ⚙️ comando/script · 🤖 `claude -p`

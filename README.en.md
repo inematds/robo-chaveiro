@@ -29,6 +29,33 @@ The board is the SpotPear ESP32-S3 1.54" (probably “muma,” “emo” version
 | Listing photos and board specs | [referencias/](referencias/) |
 | Idea for later: doll and animal bodies with the keychain as the face | [ideias/corpos/PROPOSTAS.md](ideias/corpos/PROPOSTAS.md) |
 
+## How much it costs
+
+The guide and the kit are free. You pay for the board (R$ 132.14 as of November 15, 2026, not counting shipping and import tax, which aren't known yet) and you need a PC with an NVIDIA graphics card and a Claude subscription. Through the home computer, there's no charge per conversation. The internet route, still on paper, would charge by usage.
+
+- **🧠 AI:** Claude writes each of the keychain's replies, through your subscription. Each conversation uses up a little of your plan's limit.
+- **⚙️ Software, no AI:** On the home computer, Whisper turns speech into text and Chatterbox creates the voice. arduino-cli flashes the board. None of this uses paid AI.
+- **🔌 External service:** OpenRouter, optional and still only in the design. It may charge by usage. Check the price on the official site.
+
+## What’s in the kit
+
+This kit helps you study and plan a keychain that talks by voice with children, with the design and the tests already written, before you build your own. Here’s what you get:
+
+**The keychain project**
+
+- **[Board spec sheet (in Portuguese)](DEFINICAO.md)**: brings together the screen, sound, buttons, and connections of the likely board, and flags what still needs to be checked with it in hand.
+- **[Three brains design (in Portuguese)](DEFINICAO.md)**: compares replying through the home computer, through the internet, or through both, with what each path requires.
+- **[Parent panel design (in Portuguese)](DEFINICAO.md)**: describes how name, schedules, daily time limit, pause, and text history will work. It is not a program yet.
+- **[Battery and safety rules (in Portuguese)](DEFINICAO.md)**: explains the low battery warning and the precautions around the cord, small parts, and the child's conversations.
+- **[Phased plan (in Portuguese)](PLANO.md)**: splits the build into stages, with the tests that show when each one is done and a list of risks.
+
+**What comes with it**
+
+- **[Eight body ideas (in Portuguese)](ideias/corpos/PROPOSTAS.md)**: proposes animals and dolls with the keychain as the face: material, fit, safety, and estimated cost. None has been built.
+- **[Body images](ideias/corpos)**: shows each idea and the whole family together, in nine AI-generated images. They are not photos or templates.
+- **[Ready-made AI prompt (in Portuguese)](ideias/corpos/PEDIDO-CODEX.md)**: asks an AI to research, propose, and design new bodies, with the child safety rules already included.
+- **[Reference photos and spec sheet](referencias)**: shows the keychain from the listing and the English summary of the board's parts, to compare before buying.
+
 ## The process, from start to finish
 
 Legend: 🧠 session with Nei · ⚙️ command/script · 🤖 `claude -p`

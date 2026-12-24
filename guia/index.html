@@ -125,7 +125,7 @@
   .poderes span{font-size:.82rem;color:var(--mut);line-height:1.35}
   @media (max-width:640px){.poderes{grid-template-columns:repeat(2,1fr)}}
   .card figcaption{font-size:.85rem;color:var(--mut);margin-top:8px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -167,7 +167,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Este é um projeto aberto para transformar uma plaquinha com tela de 1,54" numa espécie de bichinho de bolso que conversa por voz: a criança segura um botão, fala, e ele responde em voz alta, com um rosto de olhos grandes na tela. Ele "pensa" de um de três jeitos: pelo computador de casa, direto num serviço de IA na internet (OpenRouter), ou pelo computador de casa repassando para esse serviço. Os pais vão configurar tudo pelo celular. Hoje existe o projeto no papel e o servidor de casa, que já funciona num projeto irmão; a placa e o programa dela ainda não.</p>
   <figure><img src="assets/banner-grade.jpg" alt="Banner com seis cartões: conversa por voz, servidor de casa ou API, aviso de bateria, painel dos pais, corpos de bicho, projeto aberto" loading="lazy"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Arte ilustrativa: o bonequinho metálico é enfeite. O chaveiro de verdade é a plaquinha quadrada verde, com a tela de rosto, da imagem de cima.</figcaption></figure>
 </div></section>
@@ -287,6 +287,55 @@
     <span>Toca e mostra o rosto</span>
   </div>
   <p class="nota">Estados do rosto: pronto, ouvindo, pensando, falando; erro por 2 s e volta a pronto, sem reiniciar. No caminho pelo OpenRouter, o turno vira um pedido HTTPS com a gravação, e a resposta chega em pedaços de áudio (streaming).</p>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e o kit são gratuitos. Você paga a placa (R$ 132,14 em 15/11/2026, sem saber frete e imposto) e precisa de um PC com placa NVIDIA e da assinatura do Claude. Pelo PC de casa, não há cobrança por conversa. O caminho pela internet, ainda no papel, cobraria por uso.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>O Claude escreve cada resposta do chaveiro, pela sua assinatura. Cada conversa gasta um pouco do limite do plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>No PC de casa, o Whisper transforma a fala em texto e o Chatterbox cria a voz. O arduino-cli grava a placa. Nada disso gasta IA paga.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>OpenRouter, opcional e ainda só no desenho. Pode cobrar por uso. Confira o preço no site oficial.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Comprar a placa SpotPear de 1,54"</td><td data-l="Quem faz">🙋 Você</td><td data-l="O que gasta">R$ 132,14 em 15/11/2026, sem frete e imposto</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Ligar o servidor de casa, que vem do projeto irmão</td><td data-l="Quem faz">⚙️ Programa no seu PC</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Transformar a fala em texto com o Whisper</td><td data-l="Quem faz">⚙️ Programa no seu PC</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não definido neste repositório</td></tr>
+<tr><td data-l="Etapa">Escrever a resposta de cada conversa</td><td data-l="Quem faz">🧠 Claude, pela assinatura</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo"><code>--model</code></td></tr>
+<tr><td data-l="Etapa">Transformar a resposta em voz com o Chatterbox</td><td data-l="Quem faz">⚙️ Programa no seu PC</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não definido neste repositório</td></tr>
+<tr><td data-l="Etapa">Gravar o programa na placa (ainda não existe)</td><td data-l="Quem faz">⚙️ arduino-cli</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Usar a IA pela internet, longe de casa (opcional, ainda só no desenho)</td><td data-l="Quem faz">🔌 OpenRouter</td><td data-l="O que gasta">pode cobrar por uso</td><td data-l="Onde se troca o modelo">ainda não definido</td></tr>
+</table></div>
+<p class="cu-n">O programa da placa ainda não existe, e o código do servidor fica no projeto irmão, o Robô CoreS3 Lite. É lá que se troca o modelo. No OpenRouter, o plano prevê um teto diário de crédito.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você estudar e planejar um chaveiro que conversa por voz com crianças, com o desenho e os testes já escritos, antes de montar o seu. Para isso, você recebe tudo o que está na lista abaixo. É um projeto aberto, só com documentos e imagens: o programa da placa não existe ainda, e a placa e o servidor de casa ficam por sua conta.</p>
+<div class="duas">
+<div class="bloco">
+<h3>O projeto do chaveiro</h3>
+<ul class="lista sim">
+<li><div><strong>Ficha da placa</strong><span>reúne tela, som, botões e ligações da placa provável, e avisa o que ainda falta conferir com ela na mão.</span></div></li>
+<li><div><strong>Desenho dos três cérebros</strong><span>compara a resposta pelo computador de casa, pela internet ou pelos dois, com o que cada caminho exige.</span></div></li>
+<li><div><strong>Desenho do painel dos pais</strong><span>descreve como vão funcionar nome, horários, tempo por dia, pausa e histórico em texto. Ainda não é um programa.</span></div></li>
+<li><div><strong>Regras de bateria e segurança</strong><span>explica o aviso de carga acabando e os cuidados com cordão, peças pequenas e conversas da criança.</span></div></li>
+<li><div><strong>Plano por fases</strong><span>divide a construção em etapas, com os testes que mostram quando cada uma está pronta e uma lista de riscos.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Oito ideias de corpo</strong><span>propõe bichos e bonecos com o chaveiro no rosto: material, encaixe, segurança e custo estimado. Nenhum foi construído.</span></div></li>
+<li><div><strong>Imagens dos corpos</strong><span>mostra cada ideia e a família reunida, em nove imagens feitas por IA. Não são fotos nem moldes.</span></div></li>
+<li><div><strong>Pedido pronto para a IA</strong><span>pede a uma IA que pesquise, proponha e desenhe corpos novos, já com as regras de segurança para crianças.</span></div></li>
+<li><div><strong>Fotos e ficha de referência</strong><span>mostra o chaveiro do anúncio e o resumo em inglês das peças da placa, para comparar antes de comprar.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

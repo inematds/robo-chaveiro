@@ -38,6 +38,33 @@ rosto. Nada disso está implementado, e nenhuma API foi chamada.
 | Fotos do anúncio e ficha da placa | [referencias/](referencias/) |
 | Ideia para depois: corpos de boneco e bicho com o chaveiro como rosto | [ideias/corpos/PROPOSTAS.md](ideias/corpos/PROPOSTAS.md) |
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Você paga a placa (R$ 132,14 em 15/11/2026, sem saber frete e imposto) e precisa de um PC com placa NVIDIA e da assinatura do Claude. Pelo PC de casa, não há cobrança por conversa. O caminho pela internet, ainda no papel, cobraria por uso.
+
+- **🧠 IA:** O Claude escreve cada resposta do chaveiro, pela sua assinatura. Cada conversa gasta um pouco do limite do plano.
+- **⚙️ Programa, sem IA:** No PC de casa, o Whisper transforma a fala em texto e o Chatterbox cria a voz. O arduino-cli grava a placa. Nada disso gasta IA paga.
+- **🔌 Serviço externo:** OpenRouter, opcional e ainda só no desenho. Pode cobrar por uso. Confira o preço no site oficial.
+
+## O que vem no kit
+
+Este kit serve para você estudar e planejar um chaveiro que conversa por voz com crianças, com o desenho e os testes já escritos, antes de montar o seu. Para isso, você recebe:
+
+**O projeto do chaveiro**
+
+- **[Ficha da placa](DEFINICAO.md)**: reúne tela, som, botões e ligações da placa provável, e avisa o que ainda falta conferir com ela na mão.
+- **[Desenho dos três cérebros](DEFINICAO.md)**: compara a resposta pelo computador de casa, pela internet ou pelos dois, com o que cada caminho exige.
+- **[Desenho do painel dos pais](DEFINICAO.md)**: descreve como vão funcionar nome, horários, tempo por dia, pausa e histórico em texto. Ainda não é um programa.
+- **[Regras de bateria e segurança](DEFINICAO.md)**: explica o aviso de carga acabando e os cuidados com cordão, peças pequenas e conversas da criança.
+- **[Plano por fases](PLANO.md)**: divide a construção em etapas, com os testes que mostram quando cada uma está pronta e uma lista de riscos.
+
+**O que vem junto**
+
+- **[Oito ideias de corpo](ideias/corpos/PROPOSTAS.md)**: propõe bichos e bonecos com o chaveiro no rosto: material, encaixe, segurança e custo estimado. Nenhum foi construído.
+- **[Imagens dos corpos](ideias/corpos)**: mostra cada ideia e a família reunida, em nove imagens feitas por IA. Não são fotos nem moldes.
+- **[Pedido pronto para a IA](ideias/corpos/PEDIDO-CODEX.md)**: pede a uma IA que pesquise, proponha e desenhe corpos novos, já com as regras de segurança para crianças.
+- **[Fotos e ficha de referência](referencias)**: mostra o chaveiro do anúncio e o resumo em inglês das peças da placa, para comparar antes de comprar.
+
 ## O processo, do início ao fim
 
 Legenda: 🧠 sessão com o Nei · ⚙️ comando/script · 🤖 `claude -p`
